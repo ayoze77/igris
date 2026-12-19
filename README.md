@@ -19,3 +19,9 @@ Antes de alterar configurações do sistema, leia as opções com atenção e co
 ## Problemas ou sugestões?
 
 [Abra uma issue](https://github.com/ayoze77/igris/issues) para relatar um problema ou enviar uma sugestão.
+
+## Análise no VirusTotal
+
+[Ver análise do Igris v1.0 no VirusTotal](https://www.virustotal.com/gui/file/16622ebb97874a4604adbfff1555993f463d49c703648da81d694fbf79d1fdb8)
+
+O relatório corresponde ao executável da versão v1.0. Os resultados podem mudar com o tempo.
